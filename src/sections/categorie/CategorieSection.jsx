@@ -26,7 +26,7 @@ const CategorieSection = () => {
       tl.from(`.categorie_card:nth-child(${i + 1})`, {
         y: 200,
         opacity: 0,
-      } , '-=1')
+      } , '-=.7')
     }
   }, {scope:container})
   

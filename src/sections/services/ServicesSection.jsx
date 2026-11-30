@@ -34,7 +34,7 @@ const ServicesSection = () => {
     }, '-=0.7')
     .from('.box2', {
       opacity: 0,
-      x: 80,
+      x: 40,
     }, '-=0.8')
 
   }, { scope: container })
