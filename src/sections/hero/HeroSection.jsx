@@ -46,7 +46,7 @@ const HeroSection = () => {
             all in one place
           </h1>
 
-          <p className="title  mt-20 lg:mt-14 md:mt-16 sm:w-sm md:w-2xl text-center">
+          <p className="title  mt-20 lg:mt-14 md:mt-16 sm:w-sm px-10 md:w-2xl text-center">
             A lectus ac pulvinar tincidunt accumsan ullamcorper dolor
             at lectus acsed facilisis hac molestie aliquam ut blandit.
           </p>

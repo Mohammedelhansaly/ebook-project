@@ -1,91 +1,133 @@
-import React, { useRef } from 'react'
+
+import React, { useRef, useState } from 'react'
 import logo from '../../assets/images/logo-bookchimp.png'
-import { Heart, Menu, Search, User, X } from 'lucide-react'
+import { Heart, Menu, X } from 'lucide-react'
 import { Button } from '../../components/ui/button'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 
-const Navbar = () => {
+gsap.registerPlugin(useGSAP)
 
-  const [isMenuOpen, setIsMenuOpen] = React.useState(false)
-  gsap.registerPlugin(useGSAP)
-  
+const Navbar = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
   const container = useRef(null)
-  useGSAP(()=>{
+
+  useGSAP(() => {
     const tl = gsap.timeline({
-      defaults:{
-        ease:'power3.out',
-        duration: 1.5,
+      defaults: {
+        ease: 'power3.out',
+        duration: 1,
       },
     })
-    tl.from('.logo',{
-      y:-200,
-      opacity:0,
+
+    tl.from('.logo', {
+      y: -50,
+      opacity: 0,
     })
-    .from('.list',{
-      y:-200,
-      opacity:0,
+    .from('.nav-content', {
+      y: -50,
+      opacity: 0,
     }, '<')
-  },{scope:container})
+  }, { scope: container })
+
+  // Close menu when clicking a navigation link
+  const closeMenu = () => setIsMenuOpen(false)
+
   return (
-    <div ref={container} className='w-full h-24 flex items-center justify-between -z-10 px-16'>
-      <div className="logo w-46">
-        <img src={logo} alt="" />
+    <nav
+      ref={container}
+      className="relative z-50 w-full h-20 px-5 sm:px-8 lg:px-16 
+      flex items-center justify-between "
+    >
+      {/* Logo */}
+      <div className="logo w-24  sm:w-40 lg:w-46 shrink-0">
+        <img src={logo} alt="Bookchimp logo" className="w-full h-auto" />
       </div>
-      
-    <div className="list flex items-center justify-between">
 
-      {/* Navigation */}
-      <ul className={`
-        max-md:absolute max-md:-top-10 max-md:left-0
-        max-md:w-full max-md:h-90
-        max-md:flex-col max-md:justify-start max-md:pt-12
-        max-md:bg-white/90 max-md:backdrop-blur-md
-        flex items-center justify-center flex-col md:flex-row
-        gap-8 text-gray-900 text-sm font-normal
-        transition-all duration-300 ease-in-out
-        ${isMenuOpen
-          ? 'max-md:translate-x-0 max-md:opacity-100'
-          : 'max-md:-translate-x-full max-md:opacity-0 max-md:pointer-events-none'
-        }
-      `}>
+      {/* Desktop / Mobile Navigation */}
 
-        <li className="font-semibold transition hover:text-blue-800">Home</li>
-        <li className="font-semibold transition hover:text-blue-800">Books</li>
-        <li className="font-semibold transition hover:text-blue-800">About</li>
-        <li className="font-semibold transition hover:text-blue-800">Contact</li>
-
-      </ul>
-
-      {/* Actions */}
-      <div className="actions flex items-center gap-8 ml-14">
-
-        <div className="favorite relative">
-          <div className="w-4 h-4 bg-red-600 flex justify-center items-center rounded-full absolute bottom-4 left-4">
-            <p className="text-white text-xs">0</p>
-          </div>
-          <Heart className="text-gray-900 stroke-1" />
-        </div>
-
-        <Button className="text-white px-6 py-5 bg-blue-800 hover:bg-blue-900">
-          Connexion
-        </Button>
-
-        {/* Mobile menu button */}
-        <button
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-          className="md:hidden text-gray-600"
-          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
-        >
-          {isMenuOpen
-            ? <X size={22} strokeWidth={1.75} />
-            : <Menu size={22} strokeWidth={1.75} />
+      <ul
+        className={`
+          nav-content
+          absolute md:static
+          top-20 md:top-auto
+          left-0
+          w-full md:w-auto
+        bg-white backdrop-blur-md md:backdrop-blur-none md:bg-transparent
+          shadow-md md:shadow-none
+          flex flex-col md:flex-row md:
+          items-center
+           md:gap-8
+           md:h-20
+          md:py-0
+          z-10
+          transition-all duration-300 ease-in-out
+          ${isMenuOpen
+            ? 'opacity-100 translate-y-0 visible'
+            : 'opacity-0 -translate-y-3 invisible md:visible md:opacity-100 md:translate-y-0'
           }
-        </button>
+        `}
+      >
+        {/* Navigation links */}
+          <li className='p-3 w-full max-md:hover:bg-blue-100 '>
+            <a href="/" onClick={closeMenu}
+              className="font-semibold transition hover:text-blue-800">
+              Home
+            </a>
+          </li>
 
-      </div>
-    </div>
-    </div>
+          <li className='p-3 w-full max-md:hover:bg-blue-100'>
+            <a href="/books" onClick={closeMenu}
+              className="font-semibold transition hover:text-blue-800 hover:bg-none">
+              Books
+            </a>
+          </li>
+
+          <li className='p-3 w-full max-md:hover:bg-blue-100'>
+            <a href="/about" onClick={closeMenu}
+              className="font-semibold transition hover:text-blue-800">
+              About
+            </a>
+          </li>
+
+          <li className='p-3 w-full max-md:hover:bg-blue-100'>
+            <a href="/contact" onClick={closeMenu}
+              className="font-semibold transition hover:text-blue-800">
+              Contact
+            </a>
+          </li>
+        {/* Actions */}
+       
+      </ul>
+     
+           <div className=" nav-content flex  items-center gap-6 md:gap-7">
+          <div className="relative cursor-pointer">
+            <span className="absolute -top-2 -right-2 w-4 h-4 
+              bg-red-600 text-white text-[10px] rounded-full 
+              flex items-center justify-center">
+              0
+            </span>
+
+            <Heart className="text-gray-900 stroke-1" size={22} />
+          </div>
+
+          <Button className="text-white px-6 py-5 bg-blue-800 hover:bg-blue-900">
+            Connexion
+          </Button>
+          <button
+        onClick={() => setIsMenuOpen(!isMenuOpen)}
+        className="md:hidden text-gray-900 p-2 cursor-pointer"
+        aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+        aria-expanded={isMenuOpen}
+      >
+        {isMenuOpen ? <X size={24} strokeWidth={1.75} /> : <Menu size={24} strokeWidth={1.75} />}
+      </button>
+        </div>
+      
+      {/* Mobile menu button - Always outside the menu */}
+      
+       
+    </nav>
   )
 }
 
