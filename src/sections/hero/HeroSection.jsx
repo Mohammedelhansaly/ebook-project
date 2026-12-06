@@ -38,11 +38,11 @@ const HeroSection = () => {
       >
         <div className=" mt-20 flex flex-col lg:mt-14 md:mt-16 items-center">
 
-          <h1 className="title  text-gray-900 text-4xl lg:text-8xl md:text-7xl sm:text-4xl mt-24">
+          <h1 className="title  text-gray-900 text-4xl lg:text-8xl md:text-7xl  mt-24">
             Your favourite books,
           </h1>
 
-          <h1 className="title  text-gray-900 text-4xl lg:text-8xl md:text-7xl sm:text-4xl mt-6">
+          <h1 className="title  text-gray-900 text-4xl lg:text-8xl md:text-7xl  mt-6">
             all in one place
           </h1>
 

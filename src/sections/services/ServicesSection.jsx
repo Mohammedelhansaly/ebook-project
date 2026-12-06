@@ -42,12 +42,12 @@ const ServicesSection = () => {
   return (
     <div
       ref={container}
-      className="mt-7 md:h-55 px-16 w-full items-center gap-6 grid md:grid-cols-1 sm:h-80 lg:grid-cols-3"
+      className="my-7   px-10 md:px-16 w-full items-center gap-6 grid md:grid-cols-2 sm:h-80 lg:grid-cols-3"
     >
       {servicesData.map((s, i) => (
         <div
           key={i}
-          className={`box${i} bg-cyan-50 rounded-lg p-4 md:min-h-22  sm:min-h-10 flex items-center gap-4`}
+          className={`box${i} bg-cyan-50 rounded-lg p-4 h-16 md:h-18 lg:h-22  sm:min-h-10 flex items-center gap-4`}
         >
           <div className="icons w-8 h-8">
             <img src={s.icon} alt="icon" />

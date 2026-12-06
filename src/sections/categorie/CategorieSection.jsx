@@ -1,41 +1,12 @@
-import React, { useRef } from 'react'
-import {Card, CardTitle} from '../../components/ui/card'
 import { categoriesData } from '../../assets/data/data'
-import { useGSAP } from '@gsap/react'
-import gsap from 'gsap'
-import ScrollTrigger from 'gsap/ScrollTrigger.js'
+
 
 const CategorieSection = () => {
 
-  gsap.registerPlugin(useGSAP, ScrollTrigger)
-
-  const container = useRef(null)
-  useGSAP(()=>{
-    const tl = gsap.timeline({
-      defaults: {
-        ease: 'power3.out',
-        duration: 1,
-      },
-      scrollTrigger: {
-        trigger: container.current,
-        start: 'bottom 50%',
-        toggleActions: 'play none none',
-      },
-    })
-    for (let i = 0; i < categoriesData.length; i++){
-      tl.from(`.categorie_card:nth-child(${i + 1})`, {
-        y: 100,
-        scale: 0.5,
-        opacity: 0,
-      } , '-=.7')
-    }
-  }, {scope:container})
-  
-
   return (
-    <div className='px-16 mt-10 ' >
-      <h1 className='text-4xl font-semibold text-black text-center'>Book Categories</h1>
-      <div className="categorie_cards mt-10 grid md:grid-cols-8 sm:grid-cols-2 gap-4">
+    <div className='px-10 md:px-16 mt-16 md:mt-10' >
+      <h1 className='text-2xl md:text-4xl font-semibold text-black text-center'>Book Categories</h1>
+      <div className="categorie_cards mt-10 grid md:grid-cols-4 lg:grid-cols-8 grid-cols-2 gap-4">
         {
           categoriesData.map((category) => (
             <div
