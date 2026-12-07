@@ -4,6 +4,7 @@ import Navbar from './features/navbar/Navbar'
 import BestBooks from './sections/bestbook/BestBooks'
 import CategorieSection from './sections/categorie/CategorieSection'
 import HeroSection from './sections/hero/HeroSection'
+import Information from './sections/information/Information'
 import ServicesSection from './sections/services/ServicesSection'
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
    <ServicesSection/>
    <CategorieSection/>
    <BestBooks/>
+   <Information/>
     <Footer/>
 
    </>

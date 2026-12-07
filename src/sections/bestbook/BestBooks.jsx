@@ -38,12 +38,11 @@ const BestBooks = () => {
         <Button className='text-white px-6 py-5 bg-blue-800 hover:bg-blue-900'>View All</Button>
        </div>
         <div className='my-10 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4'>
-          <Book data={data[0]} />
-          <Book data={data[1]} />
-          <Book data={data[2]} />
-          <Book data={data[3]} />
-          <Book data={data[4]} />
-          <Book data={data[5]} />
+          {
+            data.map((book) => (
+              <Book key={book.id} book={book} />
+            ))
+          }
 
         
       </div>
