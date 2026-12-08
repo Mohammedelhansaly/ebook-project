@@ -43,7 +43,7 @@ const Information = () => {
               <div className="card-body w-1/2 ">
             <span className='px-2 py-1 rounded-sm bg-orange-500 text-white' >Free</span>
             <h2 className='mt-4 text-2xl'>{item.title}</h2>
-            <p className='mt-4 text-sm text-gray-500 w-4/5'>{item.desc}</p>
+            <p className='mt-4 text-sm text-gray-500 '>{item.desc}</p>
             <div className='mt-4 flex items-center gap-1'><a href={item.link} className='text-blue-800'>Learn More </a><Play className='text-transparent' fill='blue' size={20} strokeWidth={1.75} /></div>
             
               </div>
