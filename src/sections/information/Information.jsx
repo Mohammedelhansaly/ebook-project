@@ -3,7 +3,7 @@ import React from 'react'
 
 const Information = () => {
   return (
-    <div className="my-16 px-10 md:px-16 flex relative after:content[''] after:absolute after:w-full md:after:w-2/3 after:bg-[linear-gradient(17deg,rgba(235,149,63,0.81)_13%,rgba(237,221,83,0.44)_37%,rgba(111,153,217,0.7)_100%)] after:h-[400px] md:after:h-[100vh] after:rounded-e-xl after:left-0 after:top-0 after:-z-10">
+    <div className="my-12 px-10 md:px-16 flex relative after:content[''] after:absolute after:w-full md:after:w-2/3 after:bg-[linear-gradient(17deg,rgba(235,149,63,0.81)_13%,rgba(237,221,83,0.44)_37%,rgba(111,153,217,0.7)_100%)] after:h-[450px] md:after:h-[100vh] after:rounded-e-xl after:left-0 after:top-0 after:-z-10">
       <div className='left mt-10 flex flex-col md:block justify-center items-center'>
         <h6 className='text-center md:text-start font-semibold text-gray-200'>INFORMATION</h6>
         <h1 className='text-center md:text-start mt-6 md:mt-10 text-2xl/10  md:text-7xl/20 font-semibold w-2/3 md:w-2/4'>Try our new feature Audiobook here for <span className="text-orange-500">Free! </span></h1>
