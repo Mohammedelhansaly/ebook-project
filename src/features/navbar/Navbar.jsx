@@ -43,7 +43,7 @@ const Navbar = () => {
       flex items-center justify-between"
     >
       {/* Logo */}
-      <div className="logo w-26 md:w-40 lg:w-46 shrink-0">
+      <div className="logo w-28 md:w-40 lg:w-46 shrink-0">
         <img src={logo} alt="Bookchimp logo" className="w-full h-auto" />
       </div>
 

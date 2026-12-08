@@ -1,22 +1,57 @@
 import { Button } from '../../components/ui/button'
+import book1 from '../../assets/images/book1.jpg'
+import book2 from '../../assets/images/book2.jpg'
 import React from 'react'
+import { Play } from 'lucide-react'
 
 const Information = () => {
+
+  const smallData = [
+    {
+      id: 1,
+      title: "Audiobook",
+      desc: "Listen to your favorite books anytime, anywhere.",
+      image: book1,
+      link: "#"
+    },
+    {
+      id: 2,
+      title: "Ebook",
+      desc: "Read your favorite books anytime, anywhere.",
+      image: book2,
+      link: "#"
+    }
+  ]
   return (
-    <div className="my-12 px-10 md:px-16 flex relative after:content[''] after:absolute after:w-full md:after:w-2/3 after:bg-[linear-gradient(17deg,rgba(235,149,63,0.81)_13%,rgba(237,221,83,0.44)_37%,rgba(111,153,217,0.7)_100%)] after:h-[450px] md:after:h-[100vh] after:rounded-e-xl after:left-0 after:top-0 after:-z-10">
+    <div className=" my-12 px-10 md:px-16 flex flex-col md:flex-row gap-10  relative after:content[''] after:absolute after:w-full md:after:w-2/3 after:bg-[linear-gradient(17deg,rgba(235,149,63,0.81)_13%,rgba(237,221,83,0.44)_37%,rgba(111,153,217,0.7)_100%)] after:h-96 md:after:h-[630px] after:rounded-e-xl after:left-0 after:top-0 after:-z-10">
       <div className='left mt-10 flex flex-col md:block justify-center items-center'>
         <h6 className='text-center md:text-start font-semibold text-gray-200'>INFORMATION</h6>
-        <h1 className='text-center md:text-start mt-6 md:mt-10 text-2xl/10  md:text-7xl/20 font-semibold w-2/3 md:w-2/4'>Try our new feature Audiobook here for <span className="text-orange-500">Free! </span></h1>
+        <h1 className='text-center md:text-start mt-6 md:mt-10 text-2xl/10  md:text-7xl/20 font-semibold w-3/4 md:w-2/4'>Try our new feature Audiobook here for <span className="text-orange-500">Free! </span></h1>
         <p className='mt-5 md:text-start text-gray-500 w-full text-sm md:text-base text-center md:w-1/2' >A lectus ac pulvinar tincidunt accumsan. Ullamcorper dolor at lectus ac, sed facilisis hac. Molestie aliquam ut blandit nibh vulputate</p>
         <Button className=" mt-5 text-white px-6 py-5 bg-blue-800 hover:bg-blue-900">
             View All
         </Button>
       </div>
-      <div className='right'>
-        <div className="card">
+          <div  className='right md:flex-col md:absolute md:top-10 md:right-20 '>
 
-        </div>
+      {
+        smallData.map((item) => (
+            <div key={item.id} className="card mb-10 w-full h-64 bg-white rounded-lg shadow-md flex items-center justify-between gap-4">
+              <div className="card-image p-4 ">
+                <img className='w-36 h-55' src={item.image} alt="" />
+              </div>
+              <div className="card-body w-1/2 ">
+            <span className='px-2 py-1 rounded-sm bg-orange-500 text-white' >Free</span>
+            <h2 className='mt-4 text-2xl'>{item.title}</h2>
+            <p className='mt-4 text-sm text-gray-500 w-4/5'>{item.desc}</p>
+            <div className='mt-4 flex items-center gap-1'><a href={item.link} className='text-blue-800'>Learn More </a><Play className='text-transparent' fill='blue' size={20} strokeWidth={1.75} /></div>
+            
+              </div>
       </div>
+        ))
+      }
+                </div>
+
     </div>
   )
 }

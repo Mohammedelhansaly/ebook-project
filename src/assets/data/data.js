@@ -4,14 +4,14 @@ import icon3 from '../images/icons/heureux.png'
 
 
 
-import catimage1 from '../images/categories/romance.jpg'
-import catimage2 from '../images/categories/toys.jpg'
-import catimage3 from '../images/categories/bussiness.jpg'
-import catimage4 from '../images/categories/children.jpg'
-import catimage5 from '../images/categories/fiction.jpeg'
-import catimage6 from '../images/categories/manga.jpg'
-import catimage7 from '../images/categories/technology.jpg'
-import catimage8 from '../images/categories/entrepreneur.jpg'
+import catimage1 from '../images/categories/romance.webp'
+import catimage2 from '../images/categories/toys.webp'
+import catimage3 from '../images/categories/bussiness.webp'
+import catimage4 from '../images/categories/children.webp'
+import catimage5 from '../images/categories/fiction.webp'
+import catimage6 from '../images/categories/manga.webp'
+import catimage7 from '../images/categories/technology.webp'
+import catimage8 from '../images/categories/entrepreneur.webp'
 
 export const servicesData = [
     {
