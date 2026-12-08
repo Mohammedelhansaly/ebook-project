@@ -6,8 +6,8 @@ import Book from '../../features/book/Book'
 const BestBooks = () => {
     const [data, setData] = useState([])
 
-    useEffect(()=>{
-        axios.get('https://openlibrary.org/search.json', {
+    useEffect(async ()=>{
+        await axios.get('https://openlibrary.org/search.json', {
   params: {
     q: 'books',
     sort: 'rating',
