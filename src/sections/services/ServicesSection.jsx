@@ -42,7 +42,7 @@ const ServicesSection = () => {
   return (
     <div
       ref={container}
-      className="my-7   px-10 md:px-16 w-full items-center gap-6 grid md:grid-cols-2 sm:h-80 lg:grid-cols-3"
+      className="my-7   px-6 md:px-16 w-full items-center gap-6 grid md:grid-cols-2 sm:h-80 lg:grid-cols-3"
     >
       {servicesData.map((s, i) => (
         <div

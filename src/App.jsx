@@ -2,6 +2,7 @@ import './App.css'
 import Footer from './features/footer/Footer'
 import Navbar from './features/navbar/Navbar'
 import BestBooks from './sections/bestbook/BestBooks'
+import BookCollection from './sections/bookcollection/BookCollection'
 import CategorieSection from './sections/categorie/CategorieSection'
 import HeroSection from './sections/hero/HeroSection'
 import Information from './sections/information/Information'
@@ -19,6 +20,7 @@ function App() {
    <CategorieSection/>
    <BestBooks/>
    <Information/>
+   <BookCollection/>
     <Footer/>
 
    </>

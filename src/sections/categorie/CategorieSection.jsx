@@ -4,7 +4,7 @@ import { categoriesData } from '../../assets/data/data'
 const CategorieSection = () => {
 
   return (
-    <div className='px-10 md:px-16 mt-16 md:mt-10' >
+    <div className='px-6 md:px-16 mt-16 md:mt-10' >
       <h1 className='text-2xl md:text-4xl font-semibold text-black text-center'>Book Categories</h1>
       <div className="categorie_cards mt-10 grid md:grid-cols-4 lg:grid-cols-8 grid-cols-2 gap-4">
         {
