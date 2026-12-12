@@ -14,14 +14,14 @@ const Testimonial = () => {
   return (
     <div className="my-16 px-6 md:px-16 ">
       {/* Heading */}
-      {/* <div className="mb-10">
+      <div className="mb-10">
         <h2 className="text-2xl md:text-4xl font-semibold text-black">
           What Our Users Say
         </h2>
         <p className="mt-3 text-gray-500">
           Discover what our readers think about Bookchimp.
         </p>
-      </div> */}
+      </div>
 
       {/* Slider */}
       <Swiper
