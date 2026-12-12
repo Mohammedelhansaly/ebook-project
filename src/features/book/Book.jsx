@@ -6,7 +6,7 @@ const Book = ({book}) => {
   const heart = React.useRef(null)
   return (
     <div className='relative flex flex-col'>
-        <img className='w-full h-55 md:h-70 object-cover' src={book?.cover} alt="" />
+        <img fetchPriority='high' className='w-full h-55 md:h-70 object-cover' src={book?.cover} alt="" />
         <div className='mt-4 flex justify-between items-start '>
             <p className='w-3/4 font-semibold'>{book?.title}</p>
             <div className='star flex items-center gap-1'>

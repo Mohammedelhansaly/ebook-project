@@ -2,11 +2,13 @@ import './App.css'
 import Footer from './features/footer/Footer'
 import Navbar from './features/navbar/Navbar'
 import BestBooks from './sections/bestbook/BestBooks'
+import Blog from './sections/blog/Blog'
 import BookCollection from './sections/bookcollection/BookCollection'
 import CategorieSection from './sections/categorie/CategorieSection'
 import HeroSection from './sections/hero/HeroSection'
 import Information from './sections/information/Information'
 import ServicesSection from './sections/services/ServicesSection'
+import Testimonial from './sections/testimonial/Testimonial'
 
 function App() {
 
@@ -21,6 +23,8 @@ function App() {
    <BestBooks/>
    <Information/>
    <BookCollection/>
+   <Testimonial/>
+   <Blog/>
     <Footer/>
 
    </>

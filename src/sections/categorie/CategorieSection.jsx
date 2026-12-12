@@ -20,6 +20,7 @@ const CategorieSection = () => {
                 src={category.image}
                 className="absolute inset-0 w-full h-full object-cover"
                 alt={category.name}
+                fetchPriority='high'
               />
 
               <h3 className="text-white text-lg sm:text-xl font-semibold absolute bottom-1/3

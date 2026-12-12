@@ -2,6 +2,10 @@ import icon1 from '../images/icons/telecharger.png'
 import icon2 from '../images/icons/coche.png'
 import icon3 from '../images/icons/heureux.png'
 
+import blog7 from '../images/blog/blog7.jpg'
+import blog8 from '../images/blog/blog8.jpg'
+import blog9 from '../images/blog/blog9.jpg'
+
 
 
 import catimage1 from '../images/categories/romance.webp'
@@ -66,4 +70,66 @@ export const categoriesData = [
         image:catimage8
     },
     
+]
+
+export const testimonialsData = [
+    {
+        id:1,
+        name:"John Doe",
+        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image:"https://randomuser.me/api/portraits/men/1.jpg",
+        stars: 5
+    },
+    {
+        id:2,
+        name:"Jane Doe",
+        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image:"https://randomuser.me/api/portraits/women/1.jpg",
+        stars: 4
+    },
+    {
+        id:3,
+        name:"John Smith",
+        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image:"https://randomuser.me/api/portraits/men/2.jpg",
+        stars: 5
+    },
+    {
+        id:4,
+        name:"Jane Smith",
+        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image:"https://randomuser.me/api/portraits/women/2.jpg",
+        stars: 4
+    },
+    {
+        id:5,
+        name:"John Doe",
+        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image:"https://randomuser.me/api/portraits/men/3.jpg",
+        stars: 3
+    }
+]  
+
+export const blogData = [
+    {
+        id:1,
+        title:"The Best Books of 2023",
+        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image:blog7,
+        date:"2023-01-01"
+    },
+    {
+        id:2,
+        title: "Ullamcorper dolor lectus accumsan",
+        desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image: blog8,
+        date: "2024-12-16"
+    },
+    {
+        id:3,
+        title: "Sed elit sed dolor nulla volutpat tincidunt.",
+        desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        image: blog9,
+        date: "2024-12-16"
+    }
 ]
