@@ -36,9 +36,9 @@ const BookCollection = () => {
 
     useEffect(()=>{
         getBookCollection()
-    }, [loading])
+    }, [])
   return (
-    <div className='my-12 mt-36 px-6 md:px-16'>
+    <div className='my-12 mt-36 px-6 md:px-16 '>
         <div className=' flex items-center justify-between'>
             <h2 className='text-2xl md:text-4xl font-semibold text-black '>Books Collection</h2>
             <Button className='text-white px-6 py-5 bg-blue-800 hover:bg-blue-900'>View All</Button>

@@ -39,7 +39,7 @@ const Navbar = () => {
   return (
     <nav
       ref={container}
-      className="relative z-50 w-full h-20 px-5 sm:px-6 lg:px-16
+      className="relative z-50 w-full h-20 px-6 md:px-16
       flex items-center justify-between"
     >
       {/* Logo */}

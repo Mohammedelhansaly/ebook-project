@@ -7,6 +7,7 @@ import BookCollection from './sections/bookcollection/BookCollection'
 import CategorieSection from './sections/categorie/CategorieSection'
 import HeroSection from './sections/hero/HeroSection'
 import Information from './sections/information/Information'
+import Newsletter from './sections/newsletter/Newsletter'
 import ServicesSection from './sections/services/ServicesSection'
 import Testimonial from './sections/testimonial/Testimonial'
 
@@ -25,6 +26,7 @@ function App() {
    <BookCollection/>
    <Testimonial/>
    <Blog/>
+   <Newsletter/>
     <Footer/>
 
    </>

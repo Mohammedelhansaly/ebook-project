@@ -2,7 +2,7 @@ import React from 'react'
 import logo from '../../assets/images/logo-bookchimp.png'
 const Footer = () => {
   return (
-    <footer className="px-6 md:px-16 lg:px-20 xl:px-24">
+    <footer className="px-6 md:px-16 relative after:content[''] after:absolute after:w-full md:after:w-full after:bg-[linear-gradient(17deg,rgba(235,149,63,0.81)_13%,rgba(237,221,83,0.44)_37%,rgba(111,153,217,0.7)_100%)] after:h-96 after:h-[600px]   after:left-0 after:bottom-0 after:-z-30 ">
         <div className="flex flex-col md:flex-row items-start justify-between gap-10 py-10 border-b border-gray-500/30 text-gray-500">
             <div>
                 <img className="w-34 md:w-32" src={logo} alt="dummyLogoColored" />
