@@ -37,7 +37,7 @@ const HeroSection = () => {
       {heroSectionData
         .filter((item) => item.page === location.pathname)
         .map((item) => (
-          <div ref={container}>
+          <div ref={container} key={item.id}>
             <div
               className="top-hero top-0 absolute left-0 w-full h-screen  -z-10
         bg-no-repeat bg-cover bg-center 

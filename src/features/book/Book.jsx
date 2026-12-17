@@ -1,9 +1,7 @@
 import React from 'react'
-import img from '../../assets/images/hero.jpg'
-import { DownloadIcon, Heart, Star } from 'lucide-react'
+import { Heart, Star } from 'lucide-react'
 
 const Book = ({book}) => {
-  const heart = React.useRef(null)
   return (
     <div className='relative flex flex-col'>
         <img fetchPriority='high' className='w-full h-55 md:h-70 object-cover' src={book?.cover} alt="" />
