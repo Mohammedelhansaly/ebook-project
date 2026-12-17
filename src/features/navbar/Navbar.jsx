@@ -5,13 +5,13 @@ import { Heart, Menu, X } from 'lucide-react'
 import { Button } from '../../components/ui/button'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
+import { Link, useLocation } from 'react-router-dom'
 
 gsap.registerPlugin(useGSAP)
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const container = useRef(null)
-
   useGSAP(() => {
     const tl = gsap.timeline({
       defaults: {
@@ -72,31 +72,31 @@ const Navbar = () => {
         `}
       >
         <li className="p-3 w-full max-md:hover:bg-blue-100">
-          <a href="/" onClick={closeMenu}
+          <Link to="/" onClick={closeMenu}
             className="font-semibold transition hover:text-blue-800">
             Home
-          </a>
+          </Link>
         </li>
 
         <li className="p-3 w-full max-md:hover:bg-blue-100">
-          <a href="/books" onClick={closeMenu}
+          <Link to="/books" onClick={closeMenu}
             className="font-semibold transition hover:text-blue-800">
             Books
-          </a>
+          </Link>
         </li>
 
         <li className="p-3 w-full max-md:hover:bg-blue-100">
-          <a href="/about" onClick={closeMenu}
+          <Link to="/about" onClick={closeMenu}
             className="font-semibold transition hover:text-blue-800">
             About
-          </a>
+          </Link>
         </li>
 
         <li className="p-3 w-full max-md:hover:bg-blue-100">
-          <a href="/contact" onClick={closeMenu}
+          <Link to="/contact" onClick={closeMenu}
             className="font-semibold transition hover:text-blue-800">
             Contact
-          </a>
+          </Link>
         </li>
       </ul>
 

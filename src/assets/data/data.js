@@ -7,6 +7,12 @@ import blog8 from '../images/blog/blog8.jpg'
 import blog9 from '../images/blog/blog9.jpg'
 
 
+import hero1 from '../images/hero1.jpg'
+import hero2 from '../images/hero2.jpg'
+import hero3 from '../images/hero3.jpg'
+import hero4 from '../images/hero4.jpg'
+
+
 
 import catimage1 from '../images/categories/romance.webp'
 import catimage2 from '../images/categories/toys.webp'
@@ -20,17 +26,17 @@ import catimage8 from '../images/categories/entrepreneur.webp'
 export const servicesData = [
     {
         id: 1,
-        desc:"Free Download Of Books",
+        desc:"Free Download of Books",
         icon: icon1
     },
     {
         id: 2,
-        desc:"Refund Guarantee",
+        desc:"Secure & Reliable",
         icon: icon2
     },
     {
         id: 3,
-        desc:"Happy Customers",
+        desc:"Happy Readers",
         icon: icon3
     }
 ]
@@ -75,30 +81,30 @@ export const categoriesData = [
 export const testimonialsData = [
     {
         id:1,
-        name:"John Doe",
-        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
-        image:"https://randomuser.me/api/portraits/men/1.jpg",
+        name:"Sarah Johnson",
+        desc:"BookChimp has made discovering new books so easy. I love the variety and the simple experience!",
+        image:"https://randomuser.me/api/portraits/women/1.jpg",
         stars: 5
     },
     {
         id:2,
-        name:"Jane Doe",
-        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
-        image:"https://randomuser.me/api/portraits/women/1.jpg",
+        name:"Emily Carter",
+        desc:"A wonderful place to find my next read. The collection is impressive, and I always find something interesting.",
+        image:"https://randomuser.me/api/portraits/women/2.jpg",
         stars: 4
     },
     {
         id:3,
         name:"John Smith",
         desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
-        image:"https://randomuser.me/api/portraits/men/2.jpg",
+        image:"https://randomuser.me/api/portraits/men/1.jpg",
         stars: 5
     },
     {
         id:4,
-        name:"Jane Smith",
-        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
-        image:"https://randomuser.me/api/portraits/women/2.jpg",
+        name:"Michael Brown",
+        desc:"I enjoy exploring different genres and discovering books I wouldn't have found otherwise.",
+        image:"https://randomuser.me/api/portraits/men/2.jpg",
         stars: 4
     },
     {
@@ -113,23 +119,55 @@ export const testimonialsData = [
 export const blogData = [
     {
         id:1,
-        title:"The Best Books of 2023",
-        desc:"Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        title:"10 Books Everyone Should Read at Least Once",
+        desc:"Discover timeless stories that can inspire your imagination and change your perspective.",
         image:blog7,
         date:"2023-01-01"
     },
     {
         id:2,
-        title: "Ullamcorper dolor lectus accumsan",
-        desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        title: "How to Build a Daily Reading Habit",
+        desc: "Simple ways to make reading a rewarding part of your everyday routine.",
         image: blog8,
         date: "2024-12-16"
     },
     {
         id:3,
-        title: "Sed elit sed dolor nulla volutpat tincidunt.",
-        desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.",
+        title: "Discover the Magic of Fantasy Books",
+        desc: "Step into extraordinary worlds filled with adventure, imagination, and unforgettable characters.",
         image: blog9,
         date: "2024-12-16"
     }
+]
+
+export const heroSectionData = [
+    {
+        id:1,
+        page:"/",
+        title:"Discover Your Next Favorite Book",
+        desc:"Explore a world of knowledge, inspiration, and imagination. Discover carefully selected books across different genres and find the perfect read to inspire your next chapter.",
+        image:hero1
+    },
+    {
+        id:2,
+        page:"/about",
+        title:"About BookChimp",
+        desc:"BookChimp is your ultimate destination for discovering and exploring a wide range of books. Our platform offers a curated selection of titles across various genres, ensuring that every reader finds something to captivate their imagination.",
+        image:hero2
+    },
+    {
+        id:3,
+        page:"/books",
+        title:"Explore Our Extensive Book Collection",
+        desc:"Dive into a world of literary treasures with our extensive book collection. From timeless classics to contemporary bestsellers, we offer a diverse range of genres and authors to satisfy every reader's taste.",
+        image:hero3
+    },
+    {
+        id:4,
+        page:"/contact",
+        title:"Get in Touch with BookChimp",
+        desc:"Have questions, feedback, or inquiries? Our dedicated team is here to assist you. Reach out to us through our contact page, and we'll be happy to help you with any information you need.",
+        image:hero4
+    }
+
 ]

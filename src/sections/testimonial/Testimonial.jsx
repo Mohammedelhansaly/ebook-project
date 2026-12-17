@@ -8,7 +8,7 @@ import "swiper/css";
 import "swiper/css/pagination";
 import { Autoplay, Pagination } from "swiper/modules";
 import { testimonialsData } from "../../assets/data/data";
-import quote from "../../assets/images/quote.png"
+import quote from "../../assets/images/quote.png";
 
 const Testimonial = () => {
   return (
@@ -16,10 +16,11 @@ const Testimonial = () => {
       {/* Heading */}
       <div className="mb-10">
         <h2 className="text-2xl md:text-4xl font-semibold text-black">
-          What Our Users Say
+          What Our Readers Say
         </h2>
         <p className="mt-3 text-gray-500">
-          Discover what our readers think about Bookchimp.
+          Discover what our community thinks about BookChimp and their reading
+          experience.{" "}
         </p>
       </div>
 
@@ -49,7 +50,11 @@ const Testimonial = () => {
         {testimonialsData.map((item) => (
           <SwiperSlide key={item.id}>
             <div className="testimonial-card relative my-16 bg-white p-6 rounded-xl shadow-md min-h-64 ">
-              <img className="w-12 opacity-50 absolute top-5 right-5" src={quote} alt="Quote" />
+              <img
+                className="w-12 opacity-50 absolute top-5 right-5"
+                src={quote}
+                alt="Quote"
+              />
               <p className="mt-4 text-gray-600">{item.desc}</p>
               <div className="mt-4 flex justify-between items-center absolute bottom-4 left-6 right-6">
                 <div className="flex items-center gap-4">
@@ -57,11 +62,11 @@ const Testimonial = () => {
                   <h3 className="font-semibold">{item.name}</h3>
                 </div>
                 <div className="star flex items-center gap-1">
-                  {[1,2,3,4,5].map((star) => (
+                  {[1, 2, 3, 4, 5].map((star) => (
                     <Star
                       key={star}
                       size={20}
-                      fill={star <= item.stars ?"#f59e0b" :"none" }
+                      fill={star <= item.stars ? "#f59e0b" : "none"}
                       stroke="#f59e0b"
                     />
                   ))}

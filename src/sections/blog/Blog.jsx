@@ -10,7 +10,7 @@ const Blog = () => {
           latest Blog Posts
         </h2>
         <Button className="text-white px-6 py-5 bg-blue-800 hover:bg-blue-900">
-          View All
+          Read All Articles
         </Button>
       </div>
       <div className="my-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
