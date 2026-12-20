@@ -47,8 +47,8 @@ const AboutUsSection = () => {
           <img src={about1} alt="About Us" />
         </div>
         <div className="text1 w-full lg:w-1/2 flex flex-col gap-5">
-          <h2 className="text-gray-500 uppercase">About Us</h2>
-          <h1 className="text-5xl font-bold">About BookChimp</h1>
+          <h2 className="text-gray-500 uppercase">About bookchimp</h2>
+          <h1 className="text-5xl font-bold">A World of Stories, One Place to Discover.</h1>
           <p className="text-gray-700 mt-10">
             A lectus ac pulvinar tincidunt accumsan. Ullamcorper dolor at lectus
             ac, sed facilisis hac. Molestie aliquam ut blandit nibh vulputate
