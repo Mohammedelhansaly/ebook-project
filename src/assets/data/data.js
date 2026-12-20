@@ -23,6 +23,10 @@ import catimage6 from '../images/categories/manga.webp'
 import catimage7 from '../images/categories/technology.webp'
 import catimage8 from '../images/categories/entrepreneur.webp'
 
+import team1 from '../images/team/team1.jpg'
+import team2 from '../images/team/team2.jpg'
+import team3 from '../images/team/team3.jpg'
+
 export const servicesData = [
     {
         id: 1,
@@ -150,7 +154,7 @@ export const heroSectionData = [
     },
     {
         id:2,
-        page:"/about",
+        page:"/about-us",
         title:"About BookChimp",
         desc:"BookChimp is your ultimate destination for discovering and exploring a wide range of books. Our platform offers a curated selection of titles across various genres, ensuring that every reader finds something to captivate their imagination.",
         image:hero2
@@ -170,4 +174,25 @@ export const heroSectionData = [
         image:hero4
     }
 
+]
+
+export const TeamData = [
+    {
+        id:1,
+        name:"John Doe",
+        role:"Founder & CEO",
+        image:team1,
+    },
+    {
+        id:2,
+        name:"Jane Smith",
+        role:"Chief Marketing Officer",
+        image:team2,
+    },
+    {
+        id:3,
+        name:"Michael Johnson",
+        role:"Lead Developer",
+        image:team3
+    }
 ]

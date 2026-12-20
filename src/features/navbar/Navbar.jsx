@@ -86,7 +86,7 @@ const Navbar = () => {
         </li>
 
         <li className="p-3 w-full max-md:hover:bg-blue-100">
-          <Link to="/about" onClick={closeMenu}
+          <Link to="/about-us" onClick={closeMenu}
             className="font-semibold transition hover:text-blue-800">
             About
           </Link>

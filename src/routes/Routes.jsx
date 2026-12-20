@@ -1,15 +1,17 @@
-import React from 'react'
-import { Route , Routes} from 'react-router-dom'
-import Home from '../pages/Home/Home'
+import React from "react";
+import { Route, Routes } from "react-router-dom";
+import Home from "../pages/Home/Home";
+import AboutUs from "../pages/AboutUs/AboutUs";
 
 const PagesRoutes = () => {
   return (
     <div>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/about-us" element={<AboutUs />} />
       </Routes>
     </div>
-  )
-}
+  );
+};
 
-export default PagesRoutes
+export default PagesRoutes;
