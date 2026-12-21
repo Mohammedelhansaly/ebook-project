@@ -3,7 +3,7 @@ import SearchBar from "../../features/searchBar/SearchBar";
 import BookItem from "../../features/book/BookItem";
 import { ClipLoader } from "react-spinners";
 import axios from "axios";
-import * as Paginate from "react-paginate";
+import ReactPaginate, * as Paginate from "react-paginate";
 
 const Book = () => {
   const [data, setData] = React.useState([]);
