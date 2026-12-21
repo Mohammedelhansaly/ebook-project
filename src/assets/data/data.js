@@ -162,7 +162,7 @@ export const heroSectionData = [
     {
         id:3,
         page:"/books",
-        title:"Explore Our Extensive Book Collection",
+        title:"Explore Our Book Collection",
         desc:"Dive into a world of literary treasures with our extensive book collection. From timeless classics to contemporary bestsellers, we offer a diverse range of genres and authors to satisfy every reader's taste.",
         image:hero3
     },

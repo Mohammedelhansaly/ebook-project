@@ -1,7 +1,7 @@
 import React from 'react'
 import { Heart, Star } from 'lucide-react'
 
-const Book = ({book}) => {
+const BookItem = ({book}) => {
   return (
     <div className='relative flex flex-col'>
         <img fetchPriority='high' className='w-full h-55 md:h-70 object-cover' src={book?.cover} alt="" />
@@ -21,4 +21,4 @@ const Book = ({book}) => {
   )
 }
 
-export default Book
+export default BookItem
