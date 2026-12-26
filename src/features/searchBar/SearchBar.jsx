@@ -13,9 +13,10 @@ const SearchBar = () => {
         <Input
           className="border-0 focus-visible:ring-0  "
           placeholder="Search for books..."
+          value={"magic"}
         />
         <button className="cursor-pointer">
-          <Search size={24} strokeWidth={1.75} />
+          <Search size={24} strokeWidth={1.75}  />
         </button>
       </div>
     </div>
