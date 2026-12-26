@@ -1,8 +1,12 @@
-import React from "react";
+import React, { useState } from "react";
 import { Input } from "../../components/ui/input";
 import { Search } from "lucide-react";
 
-const SearchBar = () => {
+const SearchBar = ({ searchTerm, setSearchTerm, getBooks }) => {
+  const handleSearch = (e) => {
+    setSearchTerm(e.target.value);
+  };
+
   return (
     <div>
       <div
@@ -13,10 +17,11 @@ const SearchBar = () => {
         <Input
           className="border-0 focus-visible:ring-0  "
           placeholder="Search for books..."
-          value={"magic"}
+          onChange={handleSearch}
+          value={searchTerm}
         />
-        <button className="cursor-pointer">
-          <Search size={24} strokeWidth={1.75}  />
+        <button className="cursor-pointer" onClick={() => getBooks()}>
+          <Search size={24} strokeWidth={1.75} />
         </button>
       </div>
     </div>

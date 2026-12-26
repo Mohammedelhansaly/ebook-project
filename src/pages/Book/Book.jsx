@@ -10,9 +10,10 @@ import creative_image2 from "../../assets/images/creative2.avif";
 import creative_image3 from "../../assets/images/creative3.jpeg";
 import creative_image4 from "../../assets/images/creative4.jpeg";
 import creative_image5 from "../../assets/images/creative5.jpeg";
-import Newsletter from '../../sections/newsletter/Newsletter'
+import Newsletter from "../../sections/newsletter/Newsletter";
 
 const Book = () => {
+  const [searchTerm, setSearchTerm] = useState("magic");
   const [data, setData] = React.useState([]);
   const [loading, setLoading] = React.useState(true);
   const [currentPage, setCurrentPage] = React.useState(0);
@@ -21,13 +22,15 @@ const Book = () => {
 
   const ReactPaginate = ReactPaginateModule.default || ReactPaginateModule;
 
+
+
   const getBooks = async () => {
     setLoading(true);
 
     try {
       const res = await axios.get("https://openlibrary.org/search.json", {
         params: {
-          q: "magic",
+          q: searchTerm,
           limit: booksPerPage,
           page: currentPage + 1,
           fields: "key,title,author_name,cover_i,ratings_average",
@@ -74,14 +77,18 @@ const Book = () => {
         </div>
 
         <div className="col-span-8 md:col-span-6">
-          <SearchBar />
+          <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} getBooks={getBooks} />
 
           {!loading ? (
             <>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-10">
-                {data.map((book) => (
-                  <BookItem key={book.id} book={book} />
-                ))}
+                {data ? (
+                  data.map((book) => <BookItem key={book.id} book={book} />)
+                ) : (
+                  <div className="col-span-8 flex justify-center items-center">
+                    <p className="text-gray-500 text-lg">No books found.</p>
+                  </div>
+                )}
               </div>
 
               {pageCount > 1 && (
