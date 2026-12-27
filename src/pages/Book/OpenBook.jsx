@@ -124,7 +124,7 @@ const OpenBook = () => {
               courage and ingenuity to stay one step ahead of his pursuers.
             </p>
             <div className="my-6 flex justify-between items-center gap-3">
-              <div className="date w-1/4 p-4 border-gray-200 border-1 rounded-lg text-center" >
+              <div className="date w-1/4 p-4 border-gray-200 border-1 rounded-lg text-center">
                 <p className="text-sm text-gray-600">Date de publication</p>
                 <h2 className="mt-2">janvier 2023</h2>
               </div>
@@ -140,6 +140,61 @@ const OpenBook = () => {
                 <p className="text-sm text-gray-600">Pages</p>
                 <h2 className="mt-2">225</h2>
               </div>
+            </div>
+            <p className="text-sm text-gray-600">
+              Previews available in: anglais français
+            </p>
+            <div className="bookDetail my-6">
+              <h2 className="text-xl">Détails du livre</h2>
+              <h3 className="text-lg my-6">L'objet physique</h3>
+              <ul>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">Format</p>
+                  <p className="text-sm text-gray-800">Mass Market Paperback</p>
+                </li>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">Nombre de pages</p>
+                  <p className="text-sm text-gray-800">225</p>
+                </li>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">Dimensions</p>
+                  <p className="text-sm text-gray-800">
+                    6.1 x 4.3 x 0.6 pouces
+                  </p>
+                </li>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">Poids</p>
+                  <p className="text-sm text-gray-800">6.4 onces</p>
+                </li>
+              </ul>
+              <h3 className="text-lg my-6">Identifiants de l'édition</h3>
+              <ul>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">ISBN 10</p>
+                  <p className="text-sm text-gray-800">2081641615</p>
+                </li>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">ISBN 13</p>
+                  <p className="text-sm text-gray-800">9782081641617</p>
+                </li>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">OCLC/WorldCat</p>
+                  <p className="text-sm text-gray-800">49678437</p>
+                </li>
+              </ul>
+              <h3 className="text-lg my-6">Identifiants de l'œuvre</h3>
+              <ul>
+                <li className="flex items-center gap-10 my-3">
+                  <p className="text-xs text-gray-600 w-26">Work ID</p>
+                  <p className="text-sm text-gray-800">OL76524W</p>
+                </li>{" "}
+              </ul>
+
+              <h3 className="text-lg my-6">Critiques de la communauté (0)</h3>
+              <p className="text-sm text-gray-600">
+                Aucune critique de la communauté n'a été enregistrée pour cette
+                œuvre.
+              </p>
             </div>
           </div>
         </div>

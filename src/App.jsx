@@ -10,7 +10,7 @@ function App() {
     <>
       <div
         className="relative w-full z-20"
-        style={location.pathname === "/open" ? { height: "80px" } : {height: "100vh"}}
+        style={location.pathname !== "/open" ? { height: "100vh" } : {height: "80px"}}
       >
         <Navbar />
         <HeroSection />
