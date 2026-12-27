@@ -5,11 +5,13 @@ import PagesRoutes from "./routes/Routes";
 
 import HeroSection from "./sections/hero/HeroSection";
 
-
 function App() {
   return (
     <>
-      <div className="relative w-full h-screen z-20">
+      <div
+        className="relative w-full z-20"
+        style={location.pathname === "/open" ? { height: "80px" } : {height: "100vh"}}
+      >
         <Navbar />
         <HeroSection />
       </div>

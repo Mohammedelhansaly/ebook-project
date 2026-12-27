@@ -3,6 +3,7 @@ import { Route, Routes } from "react-router-dom";
 import Home from "../pages/Home/Home";
 import AboutUs from "../pages/AboutUs/AboutUs";
 import Book from "../pages/Book/Book";
+import OpenBook from "../pages/Book/OpenBook";
 
 const PagesRoutes = () => {
   return (
@@ -11,6 +12,7 @@ const PagesRoutes = () => {
         <Route path="/" element={<Home />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/books" element={<Book />} />
+        <Route path="/open" element={<OpenBook />} />
       </Routes>
     </div>
   );

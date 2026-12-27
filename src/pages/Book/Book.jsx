@@ -60,28 +60,14 @@ const Book = () => {
   }, [currentPage]);
   return (
     <>
-      <div className="grid grid-cols-8 gap-4 my-16 px-6 md:px-16">
-        <div className="col-span-2 hidden md:flex flex-col gap-4">
-          <div>
-            <img className="rounded-lg w-full" src={creative_image} alt="" />
-          </div>
-          <div>
-            <img className="rounded-lg w-full" src={creative_image2} alt="" />
-          </div>
-          <div>
-            <img className="rounded-lg w-full" src={creative_image3} alt="" />
-          </div>
-          <div>
-            <img className="rounded-lg w-full" src={creative_image5} alt="" />
-          </div>
-        </div>
+      <div className=" my-16 px-6 md:px-16">
+       
 
-        <div className="col-span-8 md:col-span-6">
           <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} getBooks={getBooks} />
 
           {!loading ? (
             <>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-10">
+              <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 my-10">
                 {data ? (
                   data.map((book) => <BookItem key={book.id} book={book} />)
                 ) : (
@@ -118,7 +104,6 @@ const Book = () => {
             </div>
           )}
         </div>
-      </div>
       <Newsletter />
     </>
   );
