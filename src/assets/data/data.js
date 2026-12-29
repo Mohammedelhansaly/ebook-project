@@ -172,12 +172,7 @@ export const heroSectionData = [
         title:"Get in Touch with BookChimp",
         desc:"Have questions, feedback, or inquiries? Our dedicated team is here to assist you. Reach out to us through our contact page, and we'll be happy to help you with any information you need.",
         image:hero4
-    },
-    {
-        id:5,
-        page:"/open"
     }
-
 ]
 
 export const TeamData = [

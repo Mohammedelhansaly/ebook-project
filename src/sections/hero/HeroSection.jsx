@@ -35,7 +35,9 @@ const HeroSection = () => {
   return (
     <>
       {heroSectionData
-        .filter((item) => item.page === location.pathname && item.page!== "/open")
+        .filter(
+          (item) => item.page === location.pathname,
+        )
         .map((item) => (
           <div ref={container} key={item.id}>
             <div

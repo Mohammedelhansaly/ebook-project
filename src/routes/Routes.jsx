@@ -12,7 +12,7 @@ const PagesRoutes = () => {
         <Route path="/" element={<Home />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/books" element={<Book />} />
-        <Route path="/open" element={<OpenBook />} />
+        <Route path="/book/:id" element={<OpenBook />} />
       </Routes>
     </div>
   );
